@@ -1,11 +1,12 @@
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import Section from '../../../components/ui/Section';
 import Badge from '../../../components/ui/Badge';
 import Button from '../../../components/ui/Button';
 
 function Hero() {
   return (
-    <Section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
+    <Section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-blue-50 via-sky-50 to-indigo-50">
       <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <Badge variant="purple" className="mb-4">🚀 New: AI-powered automation</Badge>
@@ -16,8 +17,12 @@ function Hero() {
             MailFlow helps you send smarter campaigns, automate workflows, and grow your revenue — all from one beautiful dashboard.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <Button size="lg" icon={<ArrowRight className="h-5 w-5" />}>Start free trial</Button>
-            <Button variant="secondary" size="lg">See live demo</Button>
+            <Link to="/signup">
+              <Button size="lg" icon={<ArrowRight className="h-5 w-5" />}>Start free trial</Button>
+            </Link>
+            <Link to="/signup">
+              <Button variant="secondary" size="lg">See live demo</Button>
+            </Link>
           </div>
           <div className="mt-8 flex items-center space-x-6">
             <div className="flex -space-x-2">

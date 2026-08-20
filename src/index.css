@@ -1,28 +1,74 @@
-/* ✅ Tailwind v4 - Without PostCSS Config */
-@import 'tailwindcss';
+/* Tailwind CSS v4 */
 
-/* Custom Theme */
+@import "tailwindcss";
+
+/* ================================
+   Custom Theme
+================================ */
+
 @theme {
+  /* Font */
+  --font-sans: "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+
+  /* Primary */
   --color-primary: #4f46e5;
   --color-primary-dark: #4338ca;
+
+  /* Indigo */
   --color-indigo-50: #eef2ff;
   --color-indigo-100: #e0e7ff;
   --color-indigo-600: #4f46e5;
   --color-indigo-700: #4338ca;
+
+  /* Brand */
+  --color-brand-50: #f6faff;
+  --color-brand-100: #eaf0f6;
+  --color-brand-200: #dce5ef;
+  --color-brand-300: #a0b8cc;
+  --color-brand-400: #2b6f9e;
+  --color-brand-500: #1f4a6b;
+  --color-brand-600: #123a5e;
+  --color-brand-700: #0b2a44;
+  --color-brand-800: #082236;
+  --color-brand-900: #0b1c2e;
+
+  /* Danger */
+  --color-danger-50: #fef0f0;
+  --color-danger-600: #c72a2a;
+  --color-danger-700: #7a1f1f;
+
+  /* Success */
+  --color-success-50: #e6f5ed;
+  --color-success-600: #1f8b4c;
+  --color-success-700: #0f4a2a;
 }
 
-/* Base Styles */
+/* ================================
+   Base Styles
+================================ */
+
 @layer base {
   html {
     scroll-behavior: smooth;
   }
-  
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
   body {
-    @apply bg-white text-gray-800 antialiased;
+    background-color: #f0f4fa;
+    @apply text-gray-800 antialiased;
   }
 }
 
-/* Utilities */
+/* ================================
+   Custom Utilities
+================================ */
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
